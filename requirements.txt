@@ -1,0 +1,11 @@
+tensorflow>=2.10
+keras-unet-collection
+opencv-python
+albumentations
+scikit-learn
+imbalanced-learn
+tqdm
+Pillow
+numpy
+pandas
+matplotlib
